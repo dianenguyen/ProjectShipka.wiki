@@ -1,5 +1,6 @@
 ## Define the Problem
-Mission Statement:  To make essential oils knowledge more accessible. Assemble recipes, combinations that have worked for people. Scientific approach and design friendly for modern users.  
+**Mission Statement:**  
+To make essential oils knowledge more accessible. Assemble recipes, combinations that have worked for people. Scientific approach and design friendly for modern users.  
 
 **Background:**   
 Essential oils are viewed as complicated, expensive and there is too much information to digest whereas over the counter supplies are much easier to consume.  
